@@ -90,7 +90,8 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 - Git repo: initialised 2026-12-02, branch `main`, first commit `181c103 build: complete kdbm lite project` (50 tracked files; `node_modules/`, `dist/`, `.npm-cache/` ignored)
 - Localhost: `http://localhost:5173` (Vite v7.3.8), verified 2026-12-02 (Work Card 01)
 - Build: `npm run build` succeeded 2026-12-02 (38 modules, `dist/` produced)
-- Remote: pending learner GitHub repo URL
+- Remote: `https://github.com/wongamirul90-glitch/malaysian-bus-tracker.git`
+- GitHub push: done 2026-12-03 — `main` at `06b4ad0`; repo live, working tree clean
 - Deploy: not started
 
 ## Environment note
@@ -144,17 +145,13 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 
 ## Open questions
 
-- 2026-12-02: Waiting for the learner to create an empty GitHub repo and paste its URL so Work Card 07 can push.
-
-- Learner check pending for Work Card 06
+- 2026-12-03: GitHub push done (`main` at `06b4ad0`). Next: learner imports the repo on Vercel (build `npm run build`, output `dist`) and pastes the live URL.
 - 2026-12-02: learner reported cards whose route looked missing. Likely cause: long names squeezed by the area/saved tag into a narrow flex column. Card layout changed so the name takes its own full-width row above the tags. Confirm with the learner; if different cards misbehave, a text description is needed because this model cannot read screenshots.
-- Note: learner cannot share screenshots with this model (no image input); rely on text descriptions
+- Note: learner cannot share screenshots with this model (no image input); rely on text descriptions.
 
 ## Next instruction for AI
 
-Read `build-status.md`, `build-blueprint.md`, `design.md`, and `work-cards/06-review-and-fix.md`. Implement only the current work card, then stop after verification and update `build-status.md`.
+Work Cards 01–06 are complete and learner-confirmed. Work Card 07 (GitHub + Vercel proof) is in progress: the GitHub half is done, the Vercel half is pending the learner.
 
-Work Card 06 is implemented and verified by the agent (review result PASS). Wait for the learner's check on `http://localhost:5173`.
-
-- If the learner replies `continue`: mark Work Card 06 complete, move to the Ship stage, and start Work Card 07 (`work-cards/07-github-vercel-proof.md`) only.
-- If the learner replies `fix`: fix only the reported problem.
+- When the learner pastes a Vercel live URL: verify it (page loads, routes render, save → refresh persists), record the URL in `build-status.md`, mark Work Card 07 complete, and set `Current KDBM Lite stage: Shipped`.
+- If the deploy fails, read the learner's error text and fix only that.
