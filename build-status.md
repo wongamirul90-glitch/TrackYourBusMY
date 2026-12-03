@@ -48,8 +48,8 @@
 
 ## Shipped proof
 
-- GitHub: https://github.com/wongamirul90-glitch/malaysian-bus-tracker
-- Live: https://malaysian-bus-tracker.vercel.app
+- GitHub: https://github.com/wongamirul90-glitch/TrackYourBusMY
+- Live: https://trackyourbusmy.vercel.app
 
 Browser-local proof coverage across the set: view data (02), mark/update interaction (03), delete (04), save + refresh persistence (04), empty state (04), design/mobile (05), full re-proof (06), live deploy proof (07).
 
@@ -96,9 +96,9 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 - Git repo: initialised 2026-12-02, branch `main`, first commit `181c103 build: complete kdbm lite project` (50 tracked files; `node_modules/`, `dist/`, `.npm-cache/` ignored)
 - Localhost: `http://localhost:5173` (Vite v7.3.8), verified 2026-12-02 (Work Card 01)
 - Build: `npm run build` succeeded 2026-12-02 (38 modules, `dist/` produced)
-- Remote: `https://github.com/wongamirul90-glitch/malaysian-bus-tracker.git`
+- Remote: `https://github.com/wongamirul90-glitch/TrackYourBusMY.git`
 - GitHub push: done 2026-12-03 â€” `main` at `06b4ad0`; repo live, working tree clean
-- Deploy: Vercel https://malaysian-bus-tracker.vercel.app — live, HTTP 200 (2026-12-03)
+- Deploy: Vercel https://trackyourbusmy.vercel.app — live, HTTP 200 (2026-12-03)
 
 ## Environment note
 
