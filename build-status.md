@@ -5,9 +5,9 @@
 - Name: Malaysian Bus Tracker (working name)
 - Build shape: Browser-local tool
 - Shape confirmation: Confirmed (2026-12-02)
-- Current KDBM Lite stage: Build
-- Current phase: Build
-- Current work card: `work-cards/06-review-and-fix.md` — implemented, awaiting learner check
+- Current KDBM Lite stage: Shipped
+- Current phase: Shipped
+- Current work card: none � Work Card 07 complete, project shipped
 
 ## Project history
 
@@ -31,7 +31,8 @@
 - [x] `work-cards/04a-search-filter-paging.md` — implemented and learner-confirmed 2026-12-02
 - [x] `work-cards/04-save-and-storage.md` — implemented and learner-confirmed 2026-12-02
 - [x] `work-cards/05-design-pass-mobile-a11y.md` — implemented and learner-confirmed 2026-12-02
-- [x] `work-cards/06-review-and-fix.md` — implemented 2026-12-02, awaiting learner check
+- [x] `work-cards/06-review-and-fix.md` � implemented and learner-confirmed 2026-12-02
+- [x] `work-cards/07-github-vercel-proof.md` � implemented and learner-confirmed 2026-12-03
 
 ## Work card queue
 
@@ -42,10 +43,15 @@
 - [x] 04A Search, Area Filter, Load More — complete, learner-confirmed
 - [x] 04 Save, Remove, localStorage — complete, learner-confirmed
 - [x] 05 Design Pass, Mobile, Accessibility — complete, learner-confirmed
-- [ ] 06 Review and Fix — `work-cards/06-review-and-fix.md` (implemented, learner check pending)
-- [ ] 07 GitHub and Vercel Proof — `work-cards/07-github-vercel-proof.md`
+- [x] 06 Review and Fix � complete, learner-confirmed
+- [x] 07 GitHub and Vercel Proof � complete, learner-confirmed (2026-12-03)
 
-Browser-local proof coverage across the set: view data (02), mark/update interaction (03), delete (04), save + refresh persistence (04), empty state (04), design/mobile (05), full re-proof (06).
+## Shipped proof
+
+- GitHub: https://github.com/wongamirul90-glitch/malaysian-bus-tracker
+- Live: https://malaysian-bus-tracker.vercel.app
+
+Browser-local proof coverage across the set: view data (02), mark/update interaction (03), delete (04), save + refresh persistence (04), empty state (04), design/mobile (05), full re-proof (06), live deploy proof (07).
 
 ## Blockers
 
@@ -92,7 +98,7 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 - Build: `npm run build` succeeded 2026-12-02 (38 modules, `dist/` produced)
 - Remote: `https://github.com/wongamirul90-glitch/malaysian-bus-tracker.git`
 - GitHub push: done 2026-12-03 — `main` at `06b4ad0`; repo live, working tree clean
-- Deploy: not started
+- Deploy: Vercel https://malaysian-bus-tracker.vercel.app � live, HTTP 200 (2026-12-03)
 
 ## Environment note
 
@@ -145,13 +151,13 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 
 ## Open questions
 
-- 2026-12-03: GitHub push done (`main` at `06b4ad0`). Next: learner imports the repo on Vercel (build `npm run build`, output `dist`) and pastes the live URL.
+- 2026-12-03: Shipped. GitHub push done; live on Vercel. Remaining ideas (not requested): real operator route data, unit tests, custom domain.
 - 2026-12-02: learner reported cards whose route looked missing. Likely cause: long names squeezed by the area/saved tag into a narrow flex column. Card layout changed so the name takes its own full-width row above the tags. Confirm with the learner; if different cards misbehave, a text description is needed because this model cannot read screenshots.
 - Note: learner cannot share screenshots with this model (no image input); rely on text descriptions.
 
 ## Next instruction for AI
 
-Work Cards 01–06 are complete and learner-confirmed. Work Card 07 (GitHub + Vercel proof) is in progress: the GitHub half is done, the Vercel half is pending the learner.
+The project is shipped. `main` is up to date with GitHub and Vercel auto-deploys from it.
 
-- When the learner pastes a Vercel live URL: verify it (page loads, routes render, save → refresh persists), record the URL in `build-status.md`, mark Work Card 07 complete, and set `Current KDBM Lite stage: Shipped`.
-- If the deploy fails, read the learner's error text and fix only that.
+- Do not start new work or change features without the learner asking.
+- Any new change should be a normal edit ? `npm run build` ? commit ? push; Vercel will redeploy.

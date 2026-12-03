@@ -67,4 +67,10 @@ If GitHub or Vercel is blocked, reply `fix` and describe the blocker so we can r
 Stop after verification. Update `build-status.md` (work card 07 status, proof links, stage `Shipped`) and wait for the learner.
 
 ## Status
-Not started
+Implemented and learner-confirmed complete 2026-12-03.
+
+- GitHub: https://github.com/wongamirul90-glitch/malaysian-bus-tracker — `main` at `255839b`, working tree clean
+- Vercel: https://malaysian-bus-tracker.vercel.app — deploy succeeded, HTTP 200
+- Live verification (agent): page returns 200 with title "Malaysian Bus Tracker"; serves `assets/index-9h0ydfNG.js` and `assets/index-CR4F6RBm.css`; the live bundle contains the storage key `kdbm.malaysian-bus-tracker.savedRoutes.v1`, `travelmode`, "Load more", "No routes match your search", route names and stops
+- Live verification (learner): opened the URL, page works; save → refresh persisted
+- No secrets or keys in the repo; `node_modules/`, `dist/`, `.npm-cache/` not tracked
