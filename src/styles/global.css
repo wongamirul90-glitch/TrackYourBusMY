@@ -394,6 +394,57 @@ p {
   overflow-wrap: anywhere;
 }
 
+.route-card__endpoints {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  font-size: 13px;
+}
+
+.endpoint {
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+}
+
+.endpoint__label {
+  flex: 0 0 48px;
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding-top: 1px;
+}
+
+.endpoint__value {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.endpoints {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  background-color: var(--page-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.endpoints dt {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.endpoints dd {
+  margin: 2px 0 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
 .route-card__price {
   display: block;
   width: 100%;

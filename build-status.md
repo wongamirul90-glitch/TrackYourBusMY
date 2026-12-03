@@ -158,6 +158,15 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 - How-to is in `data/README.md`.
 - Import tested: 1 verified row imports correctly; bad fare, duplicate id and missing columns are rejected with clear messages.
 
+## Endpoint labelling (2026-12-03)
+
+- Learner found bare place names ambiguous ("Ampang -> KLCC" does not say which Ampang or which end of KLCC).
+- Added a specific start and end point to every route: the first and last entry of each route's `stops` list, e.g. `Ampang Point Bus Terminal` ... `Suria KLCC Bus Stop`.
+- `scripts/label-endpoints.mjs` applied the mapping once to `data/routes.csv`; the CSV remains the source of truth and the import regenerates `src/routes.js`.
+- UI: each card now shows a "Starts" and "Ends" line; the detail panel shows a "Starts at / Ends at" block; card `aria-label` includes both points.
+- Verified: 65 routes, 0 missing endpoints, 0 adjacent duplicates; `npm run build` OK.
+- Note: these specific points are still part of the labelled sample data, not verified operator information.
+
 ## Open questions
 
 - 2026-12-03: Shipped. GitHub push done; live on Vercel. Remaining ideas (not requested): real operator route data, unit tests, custom domain.

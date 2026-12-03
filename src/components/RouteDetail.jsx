@@ -39,6 +39,17 @@ export default function RouteDetail({ ref, route, isSaved, onToggleSave }) {
         {!route.verified && " · Sample route"}
       </p>
 
+      <dl className="endpoints">
+        <div>
+          <dt>Starts at</dt>
+          <dd>{route.stops[0]}</dd>
+        </div>
+        <div>
+          <dt>Ends at</dt>
+          <dd>{route.stops[route.stops.length - 1]}</dd>
+        </div>
+      </dl>
+
       <p className="detail-price">
         <span className="muted-text">Fare</span> {formatRM(route.priceRM)}
       </p>

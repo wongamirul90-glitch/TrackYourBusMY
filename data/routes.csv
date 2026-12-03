@@ -1,66 +1,66 @@
 ﻿id,area,name,origin,destination,priceRM,stops,firstBus,lastBus,frequencyMinutes,verified
-kl-kls-pj-01,Kuala Lumpur,KL Sentral → Petaling Jaya,KL Sentral,Petaling Jaya,3.5,KL Sentral | Bangsar LRT | Jalan Klang Lama | Asia Jaya | Petaling Jaya,06:00,23:30,20,false
-kl-kls-mv-02,Kuala Lumpur,KL Sentral → Mid Valley,KL Sentral,Mid Valley,2.2,KL Sentral | Brickfields | Jalan Bangsar | Abdullah Hukum | Mid Valley,06:15,23:00,15,false
-kl-klcc-bb-03,Kuala Lumpur,KLCC → Bukit Bintang,KLCC,Bukit Bintang,1.8,KLCC | Ampang Park | Jalan Sultan Ismail | Pavilion KL | Bukit Bintang,06:30,23:45,12,false
-kl-titiwangsa-04,Kuala Lumpur,Titiwangsa → KL Sentral,Titiwangsa,KL Sentral,2,Titiwangsa | Chow Kit | Medan Tuanku | Masjid Jamek | KL Sentral,06:00,23:15,18,false
-kl-sentul-05,Kuala Lumpur,Sentul → KLCC,Sentul,KLCC,2.4,Sentul | Jalan Ipoh | PWTC | Titiwangsa | KLCC,06:10,23:20,22,false
-kl-kepong-06,Kuala Lumpur,Kepong → Bandar Utama,Kepong,Bandar Utama,2.6,Kepong | Jinjang | Kepong Baru | Taman Tun Dr Ismail | Bandar Utama,06:00,22:45,25,false
-kl-cheras-07,Kuala Lumpur,Cheras → Pudu,Cheras,Pudu,1.9,Cheras | Maluri | Jalan Cheras | Pudu Raya | Pudu,05:50,23:10,16,false
-kl-chowkit-08,Kuala Lumpur,Chow Kit → Masjid India,Chow Kit,Masjid India,1.4,Chow Kit | Jalan Tuanku Abdul Rahman | Medan MARA | Masjid India,06:20,23:30,10,false
-pj-asiajaya-01,Petaling Jaya,Asia Jaya → Sunway Pyramid,Asia Jaya,Sunway Pyramid,2.3,Asia Jaya | Jalan Utara | Jalan Klang Lama | Bandar Sunway | Sunway Pyramid,06:00,23:00,18,false
-pj-ss2-02,Petaling Jaya,SS2 → Kelana Jaya,SS2,Kelana Jaya,1.6,SS2 | SS4 | SS7 | Kelana Jaya LRT | Kelana Jaya,06:15,22:50,20,false
-pj-bandarutama-03,Petaling Jaya,Bandar Utama → Damansara Utama,Bandar Utama,Damansara Utama,1.5,Bandar Utama | BU11 | Damansara Utama | Uptown,06:00,23:00,14,false
-pj-kotadamansara-04,Petaling Jaya,Kota Damansara → 1 Utama,Kota Damansara,1 Utama,2.1,Kota Damansara | Sunway Giza | Mutiara Damansara | Bandar Utama | 1 Utama,06:10,23:10,22,false
-pj-tropicana-05,Petaling Jaya,Tropicana → Kelana Jaya,Tropicana,Kelana Jaya,1.9,Tropicana | Tropicana Gardens | SS2 | Kelana Jaya LRT | Kelana Jaya,06:20,22:40,25,false
-pj-seksyen17-06,Petaling Jaya,Section 17 → Asia Jaya,Section 17,Asia Jaya,1.2,Section 17 | Section 14 | Section 19 | Asia Jaya,06:30,22:30,15,false
-klang-klangsentral-01,Klang,Klang Sentral → Bukit Tinggi,Klang Sentral,Bukit Tinggi,2.8,Klang Sentral | Jalan Meru | Taman Eng Ann | Bukit Raja | Bukit Tinggi,05:50,23:00,20,false
-klang-portklang-02,Klang,Klang → Port Klang,Klang,Port Klang,3.2,Klang | Pandamaran | Bandar Puteri Klang | Port Klang Komuter | Port Klang,05:45,22:45,25,false
-klang-setiaalam-03,Klang,Setia Alam → Klang Sentral,Setia Alam,Klang Sentral,2.4,Setia Alam | Setia City Mall | Bukit Raja | Jalan Meru | Klang Sentral,06:00,23:00,22,false
-klang-meru-04,Klang,Meru → Aeon Bukit Raja,Meru,Aeon Bukit Raja,1.7,Meru | Taman Meru | Jalan Meru | Bukit Raja | Aeon Bukit Raja,06:15,22:30,18,false
-klang-banting-05,Klang,Klang → Banting,Klang,Banting,4.5,Klang | Teluk Panglima Garang | Jenjarom | Banting,06:00,22:00,40,false
-sa-sentral-01,Shah Alam,Shah Alam Sentral → i-City,Shah Alam Sentral,i-City,1.8,Shah Alam Sentral | Section 14 | Section 13 | Seksyen 7 | i-City,06:00,23:00,15,false
-sa-uitm-02,Shah Alam,Section 13 → UiTM Shah Alam,Section 13,UiTM Shah Alam,1.4,Section 13 | Section 7 | Section 2 | UiTM Shah Alam,06:15,22:45,12,false
-sa-klang-03,Shah Alam,Shah Alam → Klang,Shah Alam,Klang,2.6,Shah Alam | Padang Jawa | Bukit Raja | Jalan Meru | Klang,06:00,22:50,20,false
-sa-kotakemuning-04,Shah Alam,Kota Kemuning → Shah Alam Sentral,Kota Kemuning,Shah Alam Sentral,2,Kota Kemuning | Rimbayu | Bukit Rimau | Section 32 | Shah Alam Sentral,06:10,22:40,25,false
-sa-bukitjelutong-05,Shah Alam,Bukit Jelutong → Shah Alam,Bukit Jelutong,Shah Alam,1.5,Bukit Jelutong | Sungai Buloh | Setia Alam | Shah Alam,06:20,22:20,30,false
-sj-subangjaya-01,Subang Jaya,Subang Jaya → Sunway Pyramid,Subang Jaya,Sunway Pyramid,1.7,Subang Jaya | SS15 | Jalan Subang | Bandar Sunway | Sunway Pyramid,06:00,23:00,15,false
-sj-usj-02,Subang Jaya,USJ 7 → USJ Taipan,USJ 7,USJ Taipan,1.2,USJ 7 | USJ 9 | USJ 11 | USJ Taipan,06:15,22:45,12,false
-sj-ss15-03,Subang Jaya,SS15 → Subang Parade,SS15,Subang Parade,1.3,SS15 | Subang Jaya Komuter | SS16 | Subang Parade,06:20,22:50,13,false
-sj-putraheights-04,Subang Jaya,Putra Heights → Subang Jaya,Putra Heights,Subang Jaya,2.2,Putra Heights | USJ 21 | USJ 14 | Subang Jaya,06:00,22:40,20,false
-sj-bandarsunway-05,Subang Jaya,Bandar Sunway → Puchong,Bandar Sunway,Puchong,2.4,Bandar Sunway | Sunway Pyramid | Subang Jaya | Kinrara | Puchong,06:10,22:55,22,false
-puchong-ioi-01,Puchong,Puchong → IOI Mall Puchong,Puchong,IOI Mall Puchong,1.2,Puchong | Bandar Puteri | Puchong Jaya | IOI Mall Puchong,06:15,23:00,12,false
-puchong-kinrara-02,Puchong,Kinrara BK5 → Puchong,Kinrara BK5,Puchong,1.5,Kinrara BK5 | Kinrara BK3 | Bandar Kinrara | Puchong,06:00,22:45,16,false
-puchong-seripetaling-03,Puchong,Puchong → Seri Kembangan,Puchong,Seri Kembangan,2.1,Puchong | Putra Permai | Serdang Raya | Seri Kembangan,06:10,22:30,25,false
-puchong-putraperdana-04,Puchong,Putra Perdana → Puchong Jaya,Putra Perdana,Puchong Jaya,1.8,Putra Perdana | Puchong Prima | Puchong Perdana | Puchong Jaya,06:20,22:20,20,false
-puchong-bandarbukitpuchong-05,Puchong,Bandar Bukit Puchong → Putra Heights,Bandar Bukit Puchong,Putra Heights,2,Bandar Bukit Puchong | Puchong Utama | Puchong Prima | Putra Heights,06:05,22:35,24,false
-pjaya-sentral-01,Putrajaya,Putrajaya Sentral → Presint 1,Putrajaya Sentral,Presint 1,1,Putrajaya Sentral | Presint 2 | Presint 3 | Presint 1,06:00,23:00,10,false
-pjaya-bangunan-02,Putrajaya,Presint 2 → Bangunan Kerajaan,Presint 2,Bangunan Kerajaan,1,Presint 2 | Presint 3 | Dataran Putra | Bangunan Kerajaan,06:15,22:45,12,false
-pjaya-ioi-03,Putrajaya,Putrajaya Sentral → IOI City Mall,Putrajaya Sentral,IOI City Mall,1.6,Putrajaya Sentral | Presint 11 | Alamanda | IOI City Mall,06:20,22:50,18,false
-pjaya-presint15-04,Putrajaya,Presint 9 → Presint 15,Presint 9,Presint 15,1.2,Presint 9 | Presint 11 | Presint 14 | Presint 15,06:10,22:30,15,false
-cyber-sentral-01,Cyberjaya,Cyberjaya → Putrajaya Sentral,Cyberjaya,Putrajaya Sentral,1.8,Cyberjaya | Cyberjaya Utara | Dengkil | Putrajaya Sentral,06:00,22:40,20,false
-cyber-mmc-02,Cyberjaya,Cyberjaya → Multimedia University,Cyberjaya,Multimedia University,1,Cyberjaya | Cyberjaya Bus Terminal | MMU | Multimedia University,06:20,22:30,12,false
-cyber-gem-03,Cyberjaya,Cyberjaya → Gem In Mall,Cyberjaya,Gem In Mall,1,Cyberjaya | Cyberjaya Utara | Cyberjaya Lake Gardens | Shaftsbury Square | Gem In Mall,06:30,22:20,14,false
-cyber-selatan-04,Cyberjaya,Cyberjaya Selatan → Cyberjaya Utara,Cyberjaya Selatan,Cyberjaya Utara,1.2,Cyberjaya Selatan | Taman Sepang Putra | Cyberjaya | Cyberjaya Bus Terminal | Cyberjaya Utara,06:15,22:45,16,false
-kajang-sentral-01,Kajang,Kajang → Bandar Baru Bangi,Kajang,Bandar Baru Bangi,2.2,Kajang | Kajang Sentral | Sungai Chua | Bandar Baru Bangi,06:00,22:50,20,false
-kajang-ukm-02,Kajang,Kajang → UKM Bangi,Kajang,UKM Bangi,1.8,Kajang | Bangi | Bandar Baru Bangi | UKM Bangi,06:15,22:30,18,false
-kajang-semenyih-03,Kajang,Kajang → Semenyih,Kajang,Semenyih,2.6,Kajang | Beranang | Semenyih Sentral | Semenyih,06:10,22:10,30,false
-kajang-putrajaya-04,Kajang,Kajang → Putrajaya Sentral,Kajang,Putrajaya Sentral,3,Kajang | Sungai Chua | Bangi | Presint 15 | Putrajaya Sentral,06:00,22:20,35,false
-ampang-sentral-01,Ampang,Ampang → KLCC,Ampang,KLCC,2.5,Ampang | Ampang Point | Pandan Indah | Ampang Park | KLCC,06:00,23:00,20,false
-ampang-pandanindah-02,Ampang,Pandan Indah → Ampang,Pandan Indah,Ampang,1.5,Pandan Indah | Pandan Jaya | Pandan Mewah | Ampang,06:15,22:45,15,false
-ampang-ukay-03,Ampang,Ampang → Ukay Perdana,Ampang,Ukay Perdana,1.9,Ampang | Bukit Ampang | Ukay Heights | Ukay Perdana,06:20,22:30,25,false
-ampang-hulu-04,Ampang,Ampang → Ulu Klang,Ampang,Ulu Klang,1.6,Ampang | Bukit Ampang | Taman Melawati | Ulu Klang | Ukay Heights,06:10,22:20,22,false
-gombak-sentral-01,Gombak,Gombak → Titiwangsa,Gombak,Titiwangsa,2.4,Gombak | Gombak LRT | Batu Caves | Sentul | Titiwangsa,06:00,23:00,20,false
-gombak-batucaves-02,Gombak,Batu Caves → Gombak,Batu Caves,Gombak,1.2,Batu Caves | Taman Batu Caves | Gombak LRT | Gombak,06:15,22:40,15,false
-gombak-selayang-03,Gombak,Gombak → Selayang,Gombak,Selayang,1.8,Gombak | Taman Ehsan | Taman Samudera | Selayang,06:10,22:30,25,false
-gombak-rawang-04,Gombak,Selayang → Rawang,Selayang,Rawang,3.4,Selayang | Templer | Bandar Country Homes | Rawang,06:00,22:00,40,false
-cheras-maluri-01,Cheras,Maluri → Cheras,Maluri,Cheras,1.3,Maluri | Jalan Cheras | Taman Cheras | Cheras,06:00,23:00,12,false
-cheras-tamantun-02,Cheras,Taman Tun Perak → Maluri,Taman Tun Perak,Maluri,1.6,Taman Tun Perak | Taman Midah | Taman Maluri | Maluri,06:15,22:45,18,false
-cheras-sungaisi-03,Cheras,Cheras → Sungai Besi,Cheras,Sungai Besi,1.9,Cheras | Bandar Tun Razak | Tun Razak Exchange | Sungai Besi,06:10,22:50,20,false
-cheras-balakong-04,Cheras,Cheras → Balakong,Cheras,Balakong,2.1,Cheras | Taman Midah | Taman Connaught | Balakong,06:20,22:20,25,false
-cheras-kajang-05,Cheras,Cheras → Kajang,Cheras,Kajang,2.8,Cheras | Taman Connaught | Balakong | Sungai Chua | Kajang,06:00,22:10,30,false
-kl-pasar-09,Kuala Lumpur,Pasar Seni → Bukit Bintang,Pasar Seni,Bukit Bintang,1.6,Pasar Seni | Petaling Street | Plaza Rakyat | Bukit Bintang,06:20,23:30,10,false
-kl-tunrazakexchange-10,Kuala Lumpur,Tun Razak Exchange → Maluri,Tun Razak Exchange,Maluri,1.5,Tun Razak Exchange | Bukit Bintang | Pudu | Maluri,06:10,23:15,14,false
-kl-sungaiwong-11,Kuala Lumpur,Sungai Besi → Pudu,Sungai Besi,Pudu,1.7,Sungai Besi | Tun Razak Exchange | Pudu Raya | Pudu,06:00,23:00,16,false
-pj-seksyen14-07,Petaling Jaya,Section 14 → Section 19,Section 14,Section 19,1.1,Section 14 | Section 17 | Section 19 | Section 20,06:25,22:35,14,false
-sj-usj1-06,Subang Jaya,USJ 1 → Subang Jaya,USJ 1,Subang Jaya,1.4,USJ 1 | USJ 4 | USJ 7 | Subang Jaya,06:05,22:55,15,false
-puchong-seri-05,Puchong,Puchong Perdana → Puchong,Puchong Perdana,Puchong,1.3,Puchong Perdana | Puchong Prima | Bandar Puteri | Puchong,06:12,22:42,17,false
+kl-kls-pj-01,Kuala Lumpur,KL Sentral → Petaling Jaya,KL Sentral,Petaling Jaya,3.5,KL Sentral Bus Terminal | KL Sentral | Bangsar LRT | Jalan Klang Lama | Asia Jaya | Petaling Jaya | Petaling Jaya (Amcorp Mall) Bus Stop,06:00,23:30,20,false
+kl-kls-mv-02,Kuala Lumpur,KL Sentral → Mid Valley,KL Sentral,Mid Valley,2.2,KL Sentral Bus Terminal | KL Sentral | Brickfields | Jalan Bangsar | Abdullah Hukum | Mid Valley | Mid Valley Megamall Bus Stop,06:15,23:00,15,false
+kl-klcc-bb-03,Kuala Lumpur,KLCC → Bukit Bintang,KLCC,Bukit Bintang,1.8,Suria KLCC Bus Stop | KLCC | Ampang Park | Jalan Sultan Ismail | Pavilion KL | Bukit Bintang | Bukit Bintang MRT Bus Stop,06:30,23:45,12,false
+kl-titiwangsa-04,Kuala Lumpur,Titiwangsa → KL Sentral,Titiwangsa,KL Sentral,2,Titiwangsa Bus Hub | Titiwangsa | Chow Kit | Medan Tuanku | Masjid Jamek | KL Sentral | KL Sentral Bus Terminal,06:00,23:15,18,false
+kl-sentul-05,Kuala Lumpur,Sentul → KLCC,Sentul,KLCC,2.4,Sentul LRT Bus Stop | Sentul | Jalan Ipoh | PWTC | Titiwangsa | KLCC | Suria KLCC Bus Stop,06:10,23:20,22,false
+kl-kepong-06,Kuala Lumpur,Kepong → Bandar Utama,Kepong,Bandar Utama,2.6,Kepong Sentral Bus Stop | Kepong | Jinjang | Kepong Baru | Taman Tun Dr Ismail | Bandar Utama | Bandar Utama Bus Hub,06:00,22:45,25,false
+kl-cheras-07,Kuala Lumpur,Cheras → Pudu,Cheras,Pudu,1.9,Cheras Bus Terminal | Cheras | Maluri | Jalan Cheras | Pudu Raya | Pudu | Pudu Sentral Bus Terminal,05:50,23:10,16,false
+kl-chowkit-08,Kuala Lumpur,Chow Kit → Masjid India,Chow Kit,Masjid India,1.4,Chow Kit Bus Stop | Chow Kit | Jalan Tuanku Abdul Rahman | Medan MARA | Masjid India | Masjid India Bus Stop,06:20,23:30,10,false
+pj-asiajaya-01,Petaling Jaya,Asia Jaya → Sunway Pyramid,Asia Jaya,Sunway Pyramid,2.3,Asia Jaya LRT Bus Stop | Asia Jaya | Jalan Utara | Jalan Klang Lama | Bandar Sunway | Sunway Pyramid | Sunway Pyramid Bus Stop,06:00,23:00,18,false
+pj-ss2-02,Petaling Jaya,SS2 → Kelana Jaya,SS2,Kelana Jaya,1.6,SS2 Commercial Centre Bus Stop | SS2 | SS4 | SS7 | Kelana Jaya LRT | Kelana Jaya | Kelana Jaya LRT Bus Stop,06:15,22:50,20,false
+pj-bandarutama-03,Petaling Jaya,Bandar Utama → Damansara Utama,Bandar Utama,Damansara Utama,1.5,1 Utama / Bandar Utama Bus Hub | Bandar Utama | BU11 | Damansara Utama | Uptown | Damansara Utama (Uptown) Bus Stop,06:00,23:00,14,false
+pj-kotadamansara-04,Petaling Jaya,Kota Damansara → 1 Utama,Kota Damansara,1 Utama,2.1,Kota Damansara Bus Stop (Sunway Giza) | Kota Damansara | Sunway Giza | Mutiara Damansara | Bandar Utama | 1 Utama | 1 Utama Bus Hub,06:10,23:10,22,false
+pj-tropicana-05,Petaling Jaya,Tropicana → Kelana Jaya,Tropicana,Kelana Jaya,1.9,Tropicana Gardens Bus Stop | Tropicana | Tropicana Gardens | SS2 | Kelana Jaya LRT | Kelana Jaya | Kelana Jaya LRT Bus Stop,06:20,22:40,25,false
+pj-seksyen17-06,Petaling Jaya,Section 17 → Asia Jaya,Section 17,Asia Jaya,1.2,Section 17 Commercial Area Bus Stop | Section 17 | Section 14 | Section 19 | Asia Jaya | Asia Jaya LRT Bus Stop,06:30,22:30,15,false
+klang-klangsentral-01,Klang,Klang Sentral → Bukit Tinggi,Klang Sentral,Bukit Tinggi,2.8,Klang Sentral Bus Terminal | Klang Sentral | Jalan Meru | Taman Eng Ann | Bukit Raja | Bukit Tinggi | Bukit Tinggi Bus Stop,05:50,23:00,20,false
+klang-portklang-02,Klang,Klang → Port Klang,Klang,Port Klang,3.2,Klang Bus Station | Klang | Pandamaran | Bandar Puteri Klang | Port Klang Komuter | Port Klang | Port Klang Komuter Bus Stop,05:45,22:45,25,false
+klang-setiaalam-03,Klang,Setia Alam → Klang Sentral,Setia Alam,Klang Sentral,2.4,Setia Alam Bus Stop (Setia City Mall) | Setia Alam | Setia City Mall | Bukit Raja | Jalan Meru | Klang Sentral | Klang Sentral Bus Terminal,06:00,23:00,22,false
+klang-meru-04,Klang,Meru → Aeon Bukit Raja,Meru,Aeon Bukit Raja,1.7,Meru Bus Stop | Meru | Taman Meru | Jalan Meru | Bukit Raja | Aeon Bukit Raja | Aeon Bukit Raja Bus Stop,06:15,22:30,18,false
+klang-banting-05,Klang,Klang → Banting,Klang,Banting,4.5,Klang Bus Station | Klang | Teluk Panglima Garang | Jenjarom | Banting | Banting Bus Terminal,06:00,22:00,40,false
+sa-sentral-01,Shah Alam,Shah Alam Sentral → i-City,Shah Alam Sentral,i-City,1.8,Shah Alam Sentral Bus Terminal | Shah Alam Sentral | Section 14 | Section 13 | Seksyen 7 | i-City | i-City Bus Stop,06:00,23:00,15,false
+sa-uitm-02,Shah Alam,Section 13 → UiTM Shah Alam,Section 13,UiTM Shah Alam,1.4,Section 13 Bus Stop | Section 13 | Section 7 | Section 2 | UiTM Shah Alam | UiTM Shah Alam Bus Stop,06:15,22:45,12,false
+sa-klang-03,Shah Alam,Shah Alam → Klang,Shah Alam,Klang,2.6,Shah Alam Bus Terminal | Shah Alam | Padang Jawa | Bukit Raja | Jalan Meru | Klang | Klang Bus Station,06:00,22:50,20,false
+sa-kotakemuning-04,Shah Alam,Kota Kemuning → Shah Alam Sentral,Kota Kemuning,Shah Alam Sentral,2,Kota Kemuning Bus Stop | Kota Kemuning | Rimbayu | Bukit Rimau | Section 32 | Shah Alam Sentral | Shah Alam Sentral Bus Terminal,06:10,22:40,25,false
+sa-bukitjelutong-05,Shah Alam,Bukit Jelutong → Shah Alam,Bukit Jelutong,Shah Alam,1.5,Bukit Jelutong Bus Stop | Bukit Jelutong | Sungai Buloh | Setia Alam | Shah Alam | Shah Alam Bus Terminal,06:20,22:20,30,false
+sj-subangjaya-01,Subang Jaya,Subang Jaya → Sunway Pyramid,Subang Jaya,Sunway Pyramid,1.7,Subang Jaya Komuter Bus Stand | Subang Jaya | SS15 | Jalan Subang | Bandar Sunway | Sunway Pyramid | Sunway Pyramid Bus Stop,06:00,23:00,15,false
+sj-usj-02,Subang Jaya,USJ 7 → USJ Taipan,USJ 7,USJ Taipan,1.2,USJ 7 Bus Stop | USJ 7 | USJ 9 | USJ 11 | USJ Taipan | USJ Taipan Bus Stop,06:15,22:45,12,false
+sj-ss15-03,Subang Jaya,SS15 → Subang Parade,SS15,Subang Parade,1.3,SS15 Bus Stop | SS15 | Subang Jaya Komuter | SS16 | Subang Parade | Subang Parade Bus Stop,06:20,22:50,13,false
+sj-putraheights-04,Subang Jaya,Putra Heights → Subang Jaya,Putra Heights,Subang Jaya,2.2,Putra Heights LRT Bus Stop | Putra Heights | USJ 21 | USJ 14 | Subang Jaya | Subang Jaya Komuter Bus Stand,06:00,22:40,20,false
+sj-bandarsunway-05,Subang Jaya,Bandar Sunway → Puchong,Bandar Sunway,Puchong,2.4,Bandar Sunway Bus Stop (Sunway Pyramid) | Bandar Sunway | Sunway Pyramid | Subang Jaya | Kinrara | Puchong | Puchong Bus Terminal,06:10,22:55,22,false
+puchong-ioi-01,Puchong,Puchong → IOI Mall Puchong,Puchong,IOI Mall Puchong,1.2,Puchong Bus Terminal | Puchong | Bandar Puteri | Puchong Jaya | IOI Mall Puchong | IOI Mall Puchong Bus Stop,06:15,23:00,12,false
+puchong-kinrara-02,Puchong,Kinrara BK5 → Puchong,Kinrara BK5,Puchong,1.5,Kinrara BK5 Bus Stop | Kinrara BK5 | Kinrara BK3 | Bandar Kinrara | Puchong | Puchong Bus Terminal,06:00,22:45,16,false
+puchong-seripetaling-03,Puchong,Puchong → Seri Kembangan,Puchong,Seri Kembangan,2.1,Puchong Bus Terminal | Puchong | Putra Permai | Serdang Raya | Seri Kembangan | Seri Kembangan Bus Stop,06:10,22:30,25,false
+puchong-putraperdana-04,Puchong,Putra Perdana → Puchong Jaya,Putra Perdana,Puchong Jaya,1.8,Putra Perdana Bus Stop | Putra Perdana | Puchong Prima | Puchong Perdana | Puchong Jaya | Puchong Jaya Bus Stop,06:20,22:20,20,false
+puchong-bandarbukitpuchong-05,Puchong,Bandar Bukit Puchong → Putra Heights,Bandar Bukit Puchong,Putra Heights,2,Bandar Bukit Puchong Bus Stop | Bandar Bukit Puchong | Puchong Utama | Puchong Prima | Putra Heights | Putra Heights LRT Bus Stop,06:05,22:35,24,false
+pjaya-sentral-01,Putrajaya,Putrajaya Sentral → Presint 1,Putrajaya Sentral,Presint 1,1,Putrajaya Sentral Bus Terminal | Putrajaya Sentral | Presint 2 | Presint 3 | Presint 1 | Presint 1 Bus Stop,06:00,23:00,10,false
+pjaya-bangunan-02,Putrajaya,Presint 2 → Bangunan Kerajaan,Presint 2,Bangunan Kerajaan,1,Presint 2 Bus Stop | Presint 2 | Presint 3 | Dataran Putra | Bangunan Kerajaan | Bangunan Kerajaan (Dataran Putra) Bus Stop,06:15,22:45,12,false
+pjaya-ioi-03,Putrajaya,Putrajaya Sentral → IOI City Mall,Putrajaya Sentral,IOI City Mall,1.6,Putrajaya Sentral Bus Terminal | Putrajaya Sentral | Presint 11 | Alamanda | IOI City Mall | IOI City Mall Bus Stop,06:20,22:50,18,false
+pjaya-presint15-04,Putrajaya,Presint 9 → Presint 15,Presint 9,Presint 15,1.2,Presint 9 Bus Stop | Presint 9 | Presint 11 | Presint 14 | Presint 15 | Presint 15 Bus Stop,06:10,22:30,15,false
+cyber-sentral-01,Cyberjaya,Cyberjaya → Putrajaya Sentral,Cyberjaya,Putrajaya Sentral,1.8,Cyberjaya Bus Terminal | Cyberjaya | Cyberjaya Utara | Dengkil | Putrajaya Sentral | Putrajaya Sentral Bus Terminal,06:00,22:40,20,false
+cyber-mmc-02,Cyberjaya,Cyberjaya → Multimedia University,Cyberjaya,Multimedia University,1,Cyberjaya Bus Terminal | Cyberjaya | Cyberjaya Bus Terminal | MMU | Multimedia University | Multimedia University Bus Stop,06:20,22:30,12,false
+cyber-gem-03,Cyberjaya,Cyberjaya → Gem In Mall,Cyberjaya,Gem In Mall,1,Cyberjaya Bus Terminal | Cyberjaya | Cyberjaya Utara | Cyberjaya Lake Gardens | Shaftsbury Square | Gem In Mall | Gem In Mall Bus Stop,06:30,22:20,14,false
+cyber-selatan-04,Cyberjaya,Cyberjaya Selatan → Cyberjaya Utara,Cyberjaya Selatan,Cyberjaya Utara,1.2,Cyberjaya Selatan Bus Stop | Cyberjaya Selatan | Taman Sepang Putra | Cyberjaya | Cyberjaya Bus Terminal | Cyberjaya Utara | Cyberjaya Utara Bus Stop,06:15,22:45,16,false
+kajang-sentral-01,Kajang,Kajang → Bandar Baru Bangi,Kajang,Bandar Baru Bangi,2.2,Kajang Bus Terminal | Kajang | Kajang Sentral | Sungai Chua | Bandar Baru Bangi | Bandar Baru Bangi Bus Stop,06:00,22:50,20,false
+kajang-ukm-02,Kajang,Kajang → UKM Bangi,Kajang,UKM Bangi,1.8,Kajang Bus Terminal | Kajang | Bangi | Bandar Baru Bangi | UKM Bangi | UKM Bangi Bus Stop,06:15,22:30,18,false
+kajang-semenyih-03,Kajang,Kajang → Semenyih,Kajang,Semenyih,2.6,Kajang Bus Terminal | Kajang | Beranang | Semenyih Sentral | Semenyih | Semenyih Bus Terminal,06:10,22:10,30,false
+kajang-putrajaya-04,Kajang,Kajang → Putrajaya Sentral,Kajang,Putrajaya Sentral,3,Kajang Bus Terminal | Kajang | Sungai Chua | Bangi | Presint 15 | Putrajaya Sentral | Putrajaya Sentral Bus Terminal,06:00,22:20,35,false
+ampang-sentral-01,Ampang,Ampang → KLCC,Ampang,KLCC,2.5,Ampang Point Bus Terminal | Ampang | Ampang Point | Pandan Indah | Ampang Park | KLCC | Suria KLCC Bus Stop,06:00,23:00,20,false
+ampang-pandanindah-02,Ampang,Pandan Indah → Ampang,Pandan Indah,Ampang,1.5,Pandan Indah Bus Stop | Pandan Indah | Pandan Jaya | Pandan Mewah | Ampang | Ampang Point Bus Terminal,06:15,22:45,15,false
+ampang-ukay-03,Ampang,Ampang → Ukay Perdana,Ampang,Ukay Perdana,1.9,Ampang Point Bus Terminal | Ampang | Bukit Ampang | Ukay Heights | Ukay Perdana | Ukay Perdana Bus Stop,06:20,22:30,25,false
+ampang-hulu-04,Ampang,Ampang → Ulu Klang,Ampang,Ulu Klang,1.6,Ampang Point Bus Terminal | Ampang | Bukit Ampang | Taman Melawati | Ulu Klang | Ukay Heights | Ulu Klang Bus Stop,06:10,22:20,22,false
+gombak-sentral-01,Gombak,Gombak → Titiwangsa,Gombak,Titiwangsa,2.4,Gombak LRT Bus Terminal | Gombak | Gombak LRT | Batu Caves | Sentul | Titiwangsa | Titiwangsa Bus Hub,06:00,23:00,20,false
+gombak-batucaves-02,Gombak,Batu Caves → Gombak,Batu Caves,Gombak,1.2,Batu Caves Bus Stop | Batu Caves | Taman Batu Caves | Gombak LRT | Gombak | Gombak LRT Bus Terminal,06:15,22:40,15,false
+gombak-selayang-03,Gombak,Gombak → Selayang,Gombak,Selayang,1.8,Gombak LRT Bus Terminal | Gombak | Taman Ehsan | Taman Samudera | Selayang | Selayang Bus Terminal,06:10,22:30,25,false
+gombak-rawang-04,Gombak,Selayang → Rawang,Selayang,Rawang,3.4,Selayang Bus Terminal | Selayang | Templer | Bandar Country Homes | Rawang | Rawang Bus Terminal,06:00,22:00,40,false
+cheras-maluri-01,Cheras,Maluri → Cheras,Maluri,Cheras,1.3,Maluri MRT Bus Stop | Maluri | Jalan Cheras | Taman Cheras | Cheras | Cheras Bus Terminal,06:00,23:00,12,false
+cheras-tamantun-02,Cheras,Taman Tun Perak → Maluri,Taman Tun Perak,Maluri,1.6,Taman Tun Perak Bus Stop | Taman Tun Perak | Taman Midah | Taman Maluri | Maluri | Maluri MRT Bus Stop,06:15,22:45,18,false
+cheras-sungaisi-03,Cheras,Cheras → Sungai Besi,Cheras,Sungai Besi,1.9,Cheras Bus Terminal | Cheras | Bandar Tun Razak | Tun Razak Exchange | Sungai Besi | Sungai Besi Bus Stop,06:10,22:50,20,false
+cheras-balakong-04,Cheras,Cheras → Balakong,Cheras,Balakong,2.1,Cheras Bus Terminal | Cheras | Taman Midah | Taman Connaught | Balakong | Balakong Bus Stop,06:20,22:20,25,false
+cheras-kajang-05,Cheras,Cheras → Kajang,Cheras,Kajang,2.8,Cheras Bus Terminal | Cheras | Taman Connaught | Balakong | Sungai Chua | Kajang | Kajang Bus Terminal,06:00,22:10,30,false
+kl-pasar-09,Kuala Lumpur,Pasar Seni → Bukit Bintang,Pasar Seni,Bukit Bintang,1.6,Pasar Seni Bus Hub | Pasar Seni | Petaling Street | Plaza Rakyat | Bukit Bintang | Bukit Bintang MRT Bus Stop,06:20,23:30,10,false
+kl-tunrazakexchange-10,Kuala Lumpur,Tun Razak Exchange → Maluri,Tun Razak Exchange,Maluri,1.5,Tun Razak Exchange MRT Bus Stop | Tun Razak Exchange | Bukit Bintang | Pudu | Maluri | Maluri MRT Bus Stop,06:10,23:15,14,false
+kl-sungaiwong-11,Kuala Lumpur,Sungai Besi → Pudu,Sungai Besi,Pudu,1.7,Sungai Besi Bus Stop | Sungai Besi | Tun Razak Exchange | Pudu Raya | Pudu | Pudu Sentral Bus Terminal,06:00,23:00,16,false
+pj-seksyen14-07,Petaling Jaya,Section 14 → Section 19,Section 14,Section 19,1.1,Section 14 Bus Stop | Section 14 | Section 17 | Section 19 | Section 20 | Section 19 Bus Stop,06:25,22:35,14,false
+sj-usj1-06,Subang Jaya,USJ 1 → Subang Jaya,USJ 1,Subang Jaya,1.4,USJ 1 Bus Stop | USJ 1 | USJ 4 | USJ 7 | Subang Jaya | Subang Jaya Komuter Bus Stand,06:05,22:55,15,false
+puchong-seri-05,Puchong,Puchong Perdana → Puchong,Puchong Perdana,Puchong,1.3,Puchong Perdana Bus Stop | Puchong Perdana | Puchong Prima | Bandar Puteri | Puchong | Puchong Bus Terminal,06:12,22:42,17,false
