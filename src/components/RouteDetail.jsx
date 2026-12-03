@@ -36,6 +36,7 @@ export default function RouteDetail({ ref, route, isSaved, onToggleSave }) {
 
       <p className="detail-meta muted-text">
         {route.area} · {route.origin} → {route.destination}
+        {!route.verified && " · Sample route"}
       </p>
 
       <p className="detail-price">
@@ -49,12 +50,15 @@ export default function RouteDetail({ ref, route, isSaved, onToggleSave }) {
         ))}
       </ol>
       <p className="detail-note">
-        These stops are our sample route. Google Maps shows its own path and
-        stops between the start and end points.
+        {route.verified
+          ? "Route details supplied and checked by the site owner. Google Maps shows its own path and stops between the start and end points."
+          : "These stops are our sample route. Google Maps shows its own path and stops between the start and end points."}
       </p>
 
       <div className="timetable">
-        <p className="timetable__label">Sample timetable</p>
+        <p className="timetable__label">
+          {route.verified ? "Timetable" : "Sample timetable"}
+        </p>
         <p className="timetable__values">
           First bus {route.schedule.firstBus} · Last bus{" "}
           {route.schedule.lastBus} · About every{" "}

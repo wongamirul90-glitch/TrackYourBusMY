@@ -149,6 +149,15 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 
 - 2026-12-02 — Background motif v3: added 6 small generic invented icons (bus badge, clock, route arc, grid, chart, crosshair) at scale 0.65–0.9, each with its own float timing; design.md motif cap raised to 14 elements.
 
+## Route data pipeline (2026-12-03)
+
+- `data/routes.csv` is now the single source of truth for route data (BOM'd UTF-8, CRLF, stops separated by `|`).
+- `npm run routes:import` (`scripts/import-routes.mjs`) regenerates `src/routes.js` from the CSV and validates: required columns, numeric fare/frequency, unique ids, at least 2 stops, first/last bus present.
+- `src/routes.js` is generated � do not hand-edit.
+- Each route carries `verified`. Sample routes show a "Sample" chip on the card, "Sample route" in the detail meta, and "Sample timetable"; verified routes drop those labels.
+- How-to is in `data/README.md`.
+- Import tested: 1 verified row imports correctly; bad fare, duplicate id and missing columns are rejected with clear messages.
+
 ## Open questions
 
 - 2026-12-03: Shipped. GitHub push done; live on Vercel. Remaining ideas (not requested): real operator route data, unit tests, custom domain.
