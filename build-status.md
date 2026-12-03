@@ -2,7 +2,7 @@
 
 ## Project
 
-- Name: Malaysian Bus Tracker (working name)
+- Name: TrackYourBusMY (visible name; was "Malaysian Bus Tracker")
 - Build shape: Browser-local tool
 - Shape confirmation: Confirmed (2026-12-02)
 - Current KDBM Lite stage: Shipped
