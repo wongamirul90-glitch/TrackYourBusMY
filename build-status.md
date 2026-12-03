@@ -87,9 +87,10 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 - Git: 2.56.1.windows.1
 - Git identity: Amirul Wong / wongamirul90@gmail.com
 - KrackedDevs, GitHub, Vercel: learner confirmed ready 2026-12-02
-- Git repo: not initialised for this project
+- Git repo: initialised 2026-12-02, branch `main`, first commit `181c103 build: complete kdbm lite project` (50 tracked files; `node_modules/`, `dist/`, `.npm-cache/` ignored)
 - Localhost: `http://localhost:5173` (Vite v7.3.8), verified 2026-12-02 (Work Card 01)
-- Build: `npm run build` succeeded 2026-12-02 (31 modules, `dist/` produced)
+- Build: `npm run build` succeeded 2026-12-02 (38 modules, `dist/` produced)
+- Remote: pending learner GitHub repo URL
 - Deploy: not started
 
 ## Environment note
@@ -142,6 +143,8 @@ Browser-local proof coverage across the set: view data (02), mark/update interac
 - 2026-12-02 — Background motif v3: added 6 small generic invented icons (bus badge, clock, route arc, grid, chart, crosshair) at scale 0.65–0.9, each with its own float timing; design.md motif cap raised to 14 elements.
 
 ## Open questions
+
+- 2026-12-02: Waiting for the learner to create an empty GitHub repo and paste its URL so Work Card 07 can push.
 
 - Learner check pending for Work Card 06
 - 2026-12-02: learner reported cards whose route looked missing. Likely cause: long names squeezed by the area/saved tag into a narrow flex column. Card layout changed so the name takes its own full-width row above the tags. Confirm with the learner; if different cards misbehave, a text description is needed because this model cannot read screenshots.
