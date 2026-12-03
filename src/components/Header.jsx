@@ -3,7 +3,7 @@ export default function Header() {
     <header className="site-header">
       <h1>TrackYourBusMY</h1>
       <p>
-        Sample routes for Malaysian buses. Save the ones you use — they stay in
+        Bus routes for Malaysian riders. Save the ones you use — they stay in
         this browser.
       </p>
     </header>
